@@ -12,6 +12,9 @@ function goFix() {
 function goTailor() {
   window.location.href = "tailor.html";
 }
+function goRegister() {
+  window.location.href = "register.html";
+}
 
 function scrollTailors() {
   document.getElementById("tailors").scrollBy({ left: 250, behavior: "smooth" });
@@ -51,3 +54,10 @@ function ideas() {
     document.getElementById("idea").innerText = "Failed to get ideas. Please try again.";
   });
 }
+
+const cards = document.querySelectorAll('.flip-card');
+cards.forEach(card => {
+  card.addEventListener('click', () => {
+    card.querySelector('.flip-card-inner').classList.toggle('is-flipped');
+  });
+});
